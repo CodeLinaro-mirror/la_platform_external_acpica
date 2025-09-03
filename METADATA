@@ -1,0 +1,18 @@
+name: "ACPICA"
+description:
+    "The ACPI Component Architecture (ACPICA) project provides an open-source "
+    "operating system-independent implementation of the Advanced Configuration "
+    "and Power Interface specification (ACPI)."
+
+third_party {
+homepage: "https://github.com/acpica/acpica"
+  identifier {
+    type: "Git"
+    value: "https://github.com/acpica/acpica.git"
+    primary_source: true
+    version: "20250807"
+  }
+  version: "20250807"
+  last_upgrade_date { year: 2025 month: 9 day: 3 }
+  license_type: NOTICE
+}
